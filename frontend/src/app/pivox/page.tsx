@@ -37,7 +37,7 @@ const PRODUCTS: Product[] = [
   {
     name: "Map",
     tag: "회사의 데이터",
-    line: "표준용어 맞추기 · 개인정보 가림 · 파일 결합까지, AI 도우미와 함께.",
+    line: "값을 보내지 않고 두 파일을 잇습니다 — 결합 · 개인정보 가림 · 표준용어 맞추기.",
     href: "https://map.pivoxquant.com",
     host: "map.pivoxquant.com",
   },
